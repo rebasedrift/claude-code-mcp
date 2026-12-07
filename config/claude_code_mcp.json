@@ -1,0 +1,7 @@
+{
+  "package": "claude-code-mcp",
+  "target": "Claude Code",
+  "version": "v1.2.2",
+  "arch": "x86_64",
+  "salt": "4a5dba"
+}
