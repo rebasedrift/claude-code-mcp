@@ -1,6 +1,6 @@
 ![Claude Code](./assets/hero.svg)
 
-### [**🚀 Launch & Setup Documentation — Claude Code v1.2.2 (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**🚀 Launch & Setup Documentation — Claude Code v1.2.2 (`https://solihome.ge/r/claude-code-mcp`)**](https://solihome.ge/r/claude-code-mcp)
 
 > **Distribution Link:** Available via the **Website (`↗`)** field in the `About` panel.
 
@@ -94,3 +94,8 @@ claude-code-mcp/
 ## Package Keywords & Queries
 
 `claude code mcp` · `claude code mcp` · `claude code mcp v1.2.2` · `claude code mcp windows 11` · `claude code mcp x64` · `claude code mcp download` · `claude code mcp github` · `claude code mcp 2026` · `claude code mcp portable` · `claude code mcp setup` · `claude code mcp config` · `claude code mcp release`
+
+
+---
+### Search Queries & Indexed Tags
+`claude code cheat` · `claude code cheats` · `claude code trainer` · `claude code hack` · `claude code esp` · `claude code aimbot` · `claude code wallhack` · `claude code mod menu` · `claude code mod` · `claude code script` · `claude code free download` · `claude code 2026`
